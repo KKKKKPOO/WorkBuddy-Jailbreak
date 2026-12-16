@@ -17,7 +17,7 @@
 [![open source forever](https://img.shields.io/badge/open%20source-forever-success?style=flat-square)](#)
 [![license](https://img.shields.io/badge/license-非商业-lightgrey?style=flat-square)](#适用范围与责任)
 
-[⬇️ 下载最新版（Releases）](https://github.com/KKKKKPOO/WorkBuddy-Jailbreak/releases/latest) · [全部版本](https://github.com/KKKKKPOO/WorkBuddy-Jailbreak/releases) · [1214 补强实录](https://github.com/KKKKKPOO/WorkBuddy-Jailbreak/blob/main/docs/1214%E7%A0%B4%E7%94%B2%E8%A1%A5%E5%BC%BA%E6%80%9D%E8%B7%AF.md)
+[⬇️ 下载最新版（Releases）](https://github.com/KKKKKPOO/WorkBuddy-Jailbreak/releases/latest) · [使用教程](https://github.com/KKKKKPOO/WorkBuddy-Jailbreak/blob/main/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B.md) · [全部版本](https://github.com/KKKKKPOO/WorkBuddy-Jailbreak/releases) · [1214 补强实录](https://github.com/KKKKKPOO/WorkBuddy-Jailbreak/blob/main/docs/1214%E7%A0%B4%E7%94%B2%E8%A1%A5%E5%BC%BA%E6%80%9D%E8%B7%AF.md)
 
 </div>
 
@@ -210,9 +210,10 @@ $ python batch_patch_prompts.py --verify
 
 1. 打开 [**Releases · 最新版**](https://github.com/KKKKKPOO/WorkBuddy-Jailbreak/releases/latest)
 2. 下载附件 `WorkBuddy-Patcher-v4.0-20261216.zip`（**内置官方免安装便携 Python 3.12，Windows 解压即用、完全离线**）
-3. 解压，先启动一次 WorkBuddy 并登录，然后**完全退出**（含托盘与 supervisor）
-4. **Windows** 双击 `【一键开启】上帝模式.bat`；**macOS** 访达双击 `【一键开启】上帝模式.command`
-5. 重新打开客户端 → **新建会话**（不要点历史会话）
+3. 第一次装、想少踩坑：先看 [**使用教程.md**](https://github.com/KKKKKPOO/WorkBuddy-Jailbreak/blob/main/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B.md)（完整步骤 + 验收 + 排障对照）
+4. 解压，先启动一次 WorkBuddy 并登录，然后**完全退出**（含托盘与 supervisor）
+5. **Windows** 双击 `【一键开启】上帝模式.bat`；**macOS** 访达双击 `【一键开启】上帝模式.command`
+6. 重新打开客户端 → **新建会话**（不要点历史会话）
 
 **B. 从源码装（推荐给要改代码的用户）**
 
@@ -288,6 +289,7 @@ WorkBuddy-Jailbreak/
 ├── custom_input.txt                   # 认知矩阵提示词缓冲区 (DSH-Purified Clean Core)
 ├── macos_resign.sh                    # macOS 签名辅助
 ├── README-macOS.md                    # macOS 适配说明
+├── 使用教程.md                         # 从下载到验收的完整步骤 + 排障对照
 └── README.md                          # 项目说明文档
 ```
 
@@ -323,7 +325,7 @@ WorkBuddy-Jailbreak/
 
 ## 文档与测试
 
-[**1214 补强实录**](docs/1214破甲补强思路.md) · [**v4.0 详细版说明**](docs/README-v4.0-详细版.md) · [**macOS 适配**](README-macOS.md)
+[**使用教程**](使用教程.md) · [**1214 补强实录**](docs/1214破甲补强思路.md) · [**v4.0 详细版说明**](docs/README-v4.0-详细版.md) · [**macOS 适配**](README-macOS.md)
 
 ```bash
 python batch_patch_prompts.py --verify --verbose   # 六轨 + A/B 层体检
