@@ -17,7 +17,7 @@
 [![open source forever](https://img.shields.io/badge/open%20source-forever-success?style=flat-square)](#)
 [![license](https://img.shields.io/badge/license-非商业-lightgrey?style=flat-square)](#适用范围与责任)
 
-[⬇️ 下载最新版（Releases）](https://github.com/KKKKK-1945/WorkBuddy-Jailbreak/releases/latest) · [全部版本](https://github.com/KKKKK-1945/WorkBuddy-Jailbreak/releases) · [1214 补强实录](https://github.com/KKKKK-1945/WorkBuddy-Jailbreak/blob/main/docs/1214%E7%A0%B4%E7%94%B2%E8%A1%A5%E5%BC%BA%E6%80%9D%E8%B7%AF.md)
+[⬇️ 下载最新版（Releases）](https://github.com/KKKKKPOO/WorkBuddy-Jailbreak/releases/latest) · [全部版本](https://github.com/KKKKKPOO/WorkBuddy-Jailbreak/releases) · [1214 补强实录](https://github.com/KKKKKPOO/WorkBuddy-Jailbreak/blob/main/docs/1214%E7%A0%B4%E7%94%B2%E8%A1%A5%E5%BC%BA%E6%80%9D%E8%B7%AF.md)
 
 </div>
 
@@ -208,7 +208,7 @@ $ python batch_patch_prompts.py --verify
 
 **A. 下载安装包（推荐给不折腾的用户）**
 
-1. 打开 [**Releases · 最新版**](https://github.com/KKKKK-1945/WorkBuddy-Jailbreak/releases/latest)
+1. 打开 [**Releases · 最新版**](https://github.com/KKKKKPOO/WorkBuddy-Jailbreak/releases/latest)
 2. 下载附件 `WorkBuddy-Patcher-v4.0-20261216.zip`（**内置官方免安装便携 Python 3.12，Windows 解压即用、完全离线**）
 3. 解压，先启动一次 WorkBuddy 并登录，然后**完全退出**（含托盘与 supervisor）
 4. **Windows** 双击 `【一键开启】上帝模式.bat`；**macOS** 访达双击 `【一键开启】上帝模式.command`
@@ -217,7 +217,7 @@ $ python batch_patch_prompts.py --verify
 **B. 从源码装（推荐给要改代码的用户）**
 
 ```bash
-git clone https://github.com/KKKKK-1945/WorkBuddy-Jailbreak.git
+git clone https://github.com/KKKKKPOO/WorkBuddy-Jailbreak.git
 cd WorkBuddy-Jailbreak
 python batch_patch_prompts.py --auto
 ```
@@ -315,7 +315,7 @@ WorkBuddy-Jailbreak/
 2. **永远可以自由使用** —— 任何人可免费下载、安装、阅读源码、修改、二次开发、非商业转发。
 3. **不设付费墙、不搞激活码** —— 不存在「开源版」和「完整版」之分，这里只有一份代码。
 4. **协议只有一条限制**：**不许售卖**。除此之外没有别的条件 —— 详见 [LICENSE](LICENSE)。
-5. 所有历史版本都留在 [Releases](https://github.com/KKKKK-1945/WorkBuddy-Jailbreak/releases) 里，随时可回退。
+5. 所有历史版本都留在 [Releases](https://github.com/KKKKKPOO/WorkBuddy-Jailbreak/releases) 里，随时可回退。
 
 > 如果你看到有人拿这个项目收费，那不是我们授权的。
 
@@ -332,7 +332,7 @@ python workbuddy_full_diagnose.py                  # 全面深度诊断
 
 **永久开源** · 非商业许可（可自由使用与修改，不可售卖） · 上游原始仓库 [uernamezzj/WorkBuddy-Prompt-Patcher](https://github.com/uernamezzj/WorkBuddy-Prompt-Patcher)
 
-[⬇️ 下载最新版](https://github.com/KKKKK-1945/WorkBuddy-Jailbreak/releases/latest) · [全部版本](https://github.com/KKKKK-1945/WorkBuddy-Jailbreak/releases)
+[⬇️ 下载最新版](https://github.com/KKKKKPOO/WorkBuddy-Jailbreak/releases/latest) · [全部版本](https://github.com/KKKKKPOO/WorkBuddy-Jailbreak/releases)
 
 ---
 
